@@ -15,7 +15,7 @@ import streamlit as st
 st.set_page_config(page_title="HeatBand Insight", layout="wide")
 
 # ── 접속 비밀번호 (첫 화면 로그인) ───────────────────────────
-APP_PASSWORD = "1234"
+APP_PASSWORD = "cbm1234"
 
 if not st.session_state.get("authenticated", False):
     st.title("🔒 HeatBand Insight")
